@@ -1,0 +1,2 @@
+# johnson
+ my verilog project
